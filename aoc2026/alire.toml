@@ -1,0 +1,12 @@
+name = "aoc2026"
+description = "Advent of Code 2026"
+version = "1.0.0"
+
+authors = ["Christina Unger"]
+maintainers = ["Christina Unger <andrea.christina.unger@gmail.com>"]
+maintainers-logins = ["cunger"]
+licenses = "MIT"
+website = ""
+tags = ["advent-of-code"]
+
+executables = ["aoc2026"]
