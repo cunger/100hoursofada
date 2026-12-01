@@ -9,3 +9,8 @@ Build and run with:
 ```
 $ alr run
 ```
+
+Run GNAT prover with:
+```
+$ alr gnatprove --timeout=0 --mode=all --prover=all
+```

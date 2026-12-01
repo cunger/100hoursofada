@@ -2,9 +2,7 @@
 
 This is a playground for learning Ada, with the following toy projects:
 
-* `aoc2023` was my first Advent of Code, and I used it mainly to practice Ada.
-* `aoc2021` was done later, mainly to get familiar with SPARK.
-* `aoc2015` was also done later, and is just a quick and dirty warmup.
+* `aoc20xx` contains solutions to Advent of Code, mainly to practice Ada, get familiar with SPARK, or as a quick and dirty warmup.
 * `minesweeper` is implementing the board generation and part of the game logic of Minesweeper. Mainly for learning AUnit and trying pre- and post-conditions.
 * `playground` collects bits and pieces to try out.
 * `protohackers` are basic solutions to the [Protohackers challenges](https://protohackers.com)
@@ -18,7 +16,7 @@ I'm jumping between projects and topics, because these 100 hours are meant for e
 
 # Wisdom 🧙‍♂️
 
-> "Slow is smooth, smooth is fast." Don't rush to failure.
+> "Slow is smooth, smooth is fast."
 
 Ada Distilled:
 

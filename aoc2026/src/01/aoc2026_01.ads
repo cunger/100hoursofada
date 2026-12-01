@@ -2,7 +2,7 @@
 -- https://adventofcode.com/2026/day/1
 --------------------------------------
 
-package Aoc2026_01 is
+package Aoc2026_01 with SPARK_Mode => On is
 
    function Solve_Part1 return Natural;
    function Solve_Part2 return Natural;

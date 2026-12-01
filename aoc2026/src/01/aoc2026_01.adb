@@ -1,6 +1,6 @@
 with Ada.Text_IO;
 
-package body Aoc2026_01 is
+package body Aoc2026_01 with SPARK_Mode => On is
 
    package IO renames Ada.Text_IO;
 
@@ -36,7 +36,7 @@ package body Aoc2026_01 is
       return Id_1 * Id_2 * Id_3;
    end Solve_Part2;
 
-   function Read_Input return Counts is
+   function Read_Input return Counts with SPARK_Mode => Off is
       Input : IO.File_Type;
       Id_Counts : Counts := [others => 0];
    begin
@@ -58,7 +58,7 @@ package body Aoc2026_01 is
 
    function Id_With_Max_Count (C : Counts) return Id is
       C_Max : Natural := 0;
-      I_Max : Id;
+      I_Max : Id := Id'First;
    begin
       for I in Id'Range loop
          if C (I) > C_Max then
@@ -72,7 +72,7 @@ package body Aoc2026_01 is
 
    function Id_With_Min_Count (C : Counts) return Id is
       C_Min : Natural := 999;
-      I_Min : Id;
+      I_Min : Id := Id'First;
    begin
       for I in Id'Range loop
          if C (I) > 0 and C (I) < C_Min then
