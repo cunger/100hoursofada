@@ -10,12 +10,11 @@ package body Aoc2026_01 is
    begin
       Id_Counts := Read_Input;
 
+      -- Find ID with max count, reset, repeat.
       Id_1 := Id_With_Max_Count (Id_Counts);
       Id_Counts (Id_1) := 0;
-
       Id_2 := Id_With_Max_Count (Id_Counts);
       Id_Counts (Id_2) := 0;
-
       Id_3 := Id_With_Max_Count (Id_Counts);
 
       return Id_1 * Id_2 * Id_3;
@@ -27,12 +26,11 @@ package body Aoc2026_01 is
    begin
       Id_Counts := Read_Input;
 
+      -- Find ID with min count, reset, repeat.
       Id_1 := Id_With_Min_Count (Id_Counts);
       Id_Counts (Id_1) := 0;
-
       Id_2 := Id_With_Min_Count (Id_Counts);
       Id_Counts (Id_2) := 0;
-
       Id_3 := Id_With_Min_Count (Id_Counts);
 
       return Id_1 * Id_2 * Id_3;

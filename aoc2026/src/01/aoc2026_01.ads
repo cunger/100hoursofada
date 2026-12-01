@@ -12,7 +12,7 @@ private
    subtype Id is Positive range 100 .. 999;
 
    type Counts is array (Id) of Natural;
-   -- index: three-digit IDs
+   -- index: three-digit ID
    -- value: number of times the ID occurs in the input
 
    function Read_Input return Counts;
