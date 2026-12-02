@@ -11,15 +11,14 @@ private
 
    subtype Waypoint is Positive range 1 .. 6;
 
-   -- Returns the input modulo 6, with the result
-   -- shifted from 0..5 to 1..6
    function To_Mod_6 (N : Integer) return Waypoint;
+   -- Returns N modulo 6, with the result shifted from 0..5 to 1..6
 
    type Index is range 1 .. 1053;
    type Program is array (Index) of Waypoint;
 
-   -- Counts how often a waypoint occurs in a given program
    function Count (W : Waypoint; P : Program) return Natural;
+   -- Counts how often a waypoint occurs in a given program
 
    P : constant Program := [
       1, 3, 4, 6, 6, 3, 3, 1, 2, 3, 3, 2, 3, 4, 4, 2, 3, 1, 1, 3,
