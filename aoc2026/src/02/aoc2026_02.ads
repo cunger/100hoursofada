@@ -15,7 +15,11 @@ private
    -- shifted from 0..5 to 1..6
    function To_Mod_6 (N : Integer) return Waypoint;
 
-   type Program is array (1 .. 1053) of Waypoint;
+   type Index is range 1 .. 1053;
+   type Program is array (Index) of Waypoint;
+
+   -- Counts how often a waypoint occurs in a given program
+   function Count (W : Waypoint; P : Program) return Natural;
 
    P : constant Program := [
       1, 3, 4, 6, 6, 3, 3, 1, 2, 3, 3, 2, 3, 4, 4, 2, 3, 1, 1, 3,
