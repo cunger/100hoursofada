@@ -16,4 +16,6 @@ private
 
    procedure Read_Input;
 
+   function Restrict_To_Index_Range (N : Natural) return Index;
+
 end Aoc2026_03;
