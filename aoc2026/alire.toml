@@ -10,3 +10,7 @@ website = ""
 tags = ["advent-of-code"]
 
 executables = ["aoc2026"]
+
+[[depends-on]]
+gnatprove = "14.1.1"
+utilada = "2.6.0"
