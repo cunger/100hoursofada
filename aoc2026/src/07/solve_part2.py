@@ -89,14 +89,12 @@ while "X" not in resolved:
                 coords = (2 * coord1[0] - coord2[0], 2 * coord1[1] - coord2[1])
                 resolved[right1_ref] = coords
 
+    # Stop when there's nothing more to resolve.
     if len(resolved.keys()) == num_resolved:
         break
 
     num_resolved = len(resolved.keys())
 
-
-for left, right in instructions.items():
-    print(left, right)
 
 print(f"{num_resolved} resolved")
 print(f"{iterations} iterations")
