@@ -1,8 +1,4 @@
--- with Ada.Text_IO;
-
 package body Aoc2026_07 with SPARK_Mode => On is
-
-   -- package IO renames Ada.Text_IO;
 
    Input : Matrix := [others => [others => 0.0]];
 
