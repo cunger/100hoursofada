@@ -127,39 +127,7 @@ while True:
     ### If "A is between B and C", "B is X,Y from B'",
     ### "C is X,Y from C'" and "D is between B' and C'",
     ### then "A is X,Y from D" (and "D is -X,-Y from A").
-    ### Note:
-    ### This part was missing from my solution and was added with Claude's help.
-
-    offsets  = {}  # B: [(X, Y, B')] meaning "B is X,Y from B'"
-    betweens = []  # (A, B, C) meaning "A is between B and C"
-    midpoint = {}  # (B, C): [A]
-
-    for instruction in instructions:
-        left, right = instruction.split(" is ")
-
-        match = re.search(PATTERN_MOVE, right)
-        if match:
-            x = int(f"{match.group(1)}{match.group(2)}")
-            y = int(f"{match.group(3)}{match.group(4)}")
-            offsets.setdefault(left, set()).add((x, y, match.group(5)))
-
-        match = re.search(PATTERN_BETWEEN, right)
-        if match:
-            b, c = match.group(1), match.group(2)
-            betweens.append((left, b, c))
-            midpoint.setdefault((b, c), set()).add(left)
-            midpoint.setdefault((c, b), set()).add(left)
-
-    for a, b, c in betweens:
-        for x1, y1, b_prime in offsets.get(b, ()):
-            for x2, y2, c_prime in offsets.get(c, ()):
-                if (x1, y1) != (x2, y2):
-                    continue
-                for d in midpoint.get((b_prime, c_prime), ()):
-                    if d == a:
-                        continue
-                    inferred_instructions.add(f"{a} is {x1:+d},{y1:+d} from {d}")
-                    inferred_instructions.add(f"{d} is {-x1:+d},{-y1:+d} from {a}")
+    ### TODO This part was missing from my solution.
 
     # Stop if nothing new was inferred.
     inferred_instructions -= instructions
