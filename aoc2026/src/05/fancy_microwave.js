@@ -28,6 +28,7 @@ function bksp() {
   return str => str.length === 1 ? "0" : str.substr(0, str.length - 1);
 }
 
+// [*6] [4] [oct] [7] [bksp] [*9] [1->9] [/2] [0->9]
 buttons = [
   multiplyBy(6),
   append("4"),
