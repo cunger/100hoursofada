@@ -3,9 +3,10 @@ with Ada.Text_IO;
 -- with Aoc2026_02;
 -- with Aoc2026_03;
 -- with Aoc2026_04;
+with Aoc2026_05;
 -- with Aoc2026_06;
 -- with Aoc2026_07;
-with Aoc2026_08;
+-- with Aoc2026_08;
 
 procedure Aoc2026 is
    procedure Print (Line : String) renames Ada.Text_IO.Put_Line;
@@ -26,6 +27,10 @@ begin
    -- Print (Aoc2026_04.Solve_Part1'Image);
    -- Print (Aoc2026_04.Solve_Part2'Image);
 
+   Print ("--- 05 ---");
+   Print (Aoc2026_05.Solve_Part1'Image);
+   Print (Aoc2026_05.Solve_Part2'Image);
+
    -- Print ("--- 06 ---");
    -- Print (Aoc2026_06.Solve_Part1'Image);
    -- Print (Aoc2026_06.Solve_Part2'Image);
@@ -35,8 +40,8 @@ begin
    -- Print (Aoc2026_07.Look_Up_Solution_For_Part1'Image);
    -- Print (Aoc2026_07.Look_Up_Solution_For_Part2'Image);
 
-   Print ("--- 08 ---");
-   Print (Aoc2026_08.Solve_Part1);
-   Print (Aoc2026_08.Solve_Part2);
+   -- Print ("--- 08 ---");
+   -- Print (Aoc2026_08.Solve_Part1);
+   -- Print (Aoc2026_08.Solve_Part2);
 
 end Aoc2026;
